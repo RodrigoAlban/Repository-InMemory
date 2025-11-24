@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Repository-JSON")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2e8990712395f71df02db0241359e9c446c592a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+098b9c8eb7d8a5aad9011e7254a26897f54dff0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Repository-JSON")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Repository-JSON")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
