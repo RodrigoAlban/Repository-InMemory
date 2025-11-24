@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Repository_In_Memory
+namespace Repository_JSON
 {
   public class TransactionRepository : IRepository<Transaction>
   {

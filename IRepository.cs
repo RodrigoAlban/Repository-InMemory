@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace Repository_In_Memory
+namespace Repository_JSON
 {
   public interface IRepository<T>
   {

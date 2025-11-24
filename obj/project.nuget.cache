@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "ZYeURKkEpAI=",
+  "dgSpecHash": "3kBgpbINPO8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\Repository-In-Memory.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\Repository-JSON.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\utfpr\\.nuget\\packages\\system.text.json\\9.0.0\\system.text.json.9.0.0.nupkg.sha512"
+  ],
   "logs": []
 }

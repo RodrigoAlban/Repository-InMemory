@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\Repository-In-Memory.csproj": {}
+    "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\Repository-In-Memory.csproj": {}
   },
   "projects": {
-    "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\Repository-In-Memory.csproj": {
+    "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\Repository-In-Memory.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\Repository-In-Memory.csproj",
+        "projectUniqueName": "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\Repository-In-Memory.csproj",
         "projectName": "Repository-In-Memory",
-        "projectPath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\Repository-In-Memory.csproj",
-        "packagesPath": "C:\\Users\\rodri\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\POO-Fase06\\Repository-In-Memory\\obj\\",
+        "projectPath": "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\Repository-In-Memory.csproj",
+        "packagesPath": "C:\\Users\\utfpr\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\utfpr\\Documents\\GitHub\\Fase06-POO\\Repository-InMemory\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\rodri\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\utfpr\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -49,6 +49,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

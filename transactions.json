@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Amount": 200.00,
+    "Description": "Transfer\u00EAncia PIX",
+    "Date": "2025-11-24T09:43:24.691667-03:00"
+  },
+  {
+    "Id": 3,
+    "Amount": 59.90,
+    "Description": "Pagamento d\u00E9bito",
+    "Date": "2025-11-24T10:14:39.8316238-03:00"
+  }
+]

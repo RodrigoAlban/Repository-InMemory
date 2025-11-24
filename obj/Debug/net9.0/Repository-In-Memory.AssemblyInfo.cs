@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Repository-In-Memory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0131d8c10442031d7aae95d30ca1df8f49a76b17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5362b96bfc417cc82e38009199a6c24759eccea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Repository-In-Memory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Repository-In-Memory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

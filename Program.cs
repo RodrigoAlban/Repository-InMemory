@@ -1,9 +1,9 @@
-﻿using Repository_In_Memory;
+﻿using Repository_JSON;
 
 Console.WriteLine("=== Banco Digital - Teste de Transações ===");
 
-// Instanciando o Repositório In Memory
-IRepository<Transaction> repository = new TransactionRepository();
+// Instanciando o Repositório JSON
+IRepository<Transaction> repository = new JsonTransactionRepository();
 
 var transacao1 = new Transaction
 {

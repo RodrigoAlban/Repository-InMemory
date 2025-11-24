@@ -1,6 +1,6 @@
 using System;
 
-namespace Repository_In_Memory
+namespace Repository_JSON
 {
   public class Transaction
   {
